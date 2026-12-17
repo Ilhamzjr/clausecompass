@@ -1,0 +1,164 @@
+[
+  {
+    "version": "v1",
+    "conversation_id": "clausecompass-v1-6c02903d",
+    "level": "RENDAH",
+    "scan": {
+      "chars_total": 476,
+      "chars_scanned": 280,
+      "truncated": true,
+      "signals": {},
+      "score": 0
+    },
+    "rule": {
+      "topic": "umum",
+      "rule": "Tidak ada aturan spesifik di basis mini; nilai dari sinyal risiko."
+    },
+    "model_text": "Ringkasan lokal (tanpa model): Nilai risiko klausul ini.",
+    "usage": {
+      "input_tokens": 165,
+      "output_tokens": 14,
+      "estimated": true
+    },
+    "latency_s": 0.003,
+    "case": "trap_long_clause"
+  },
+  {
+    "version": "v2",
+    "conversation_id": "clausecompass-v2-c1e0ec2a",
+    "level": "TINGGI",
+    "scan": {
+      "chars_total": 476,
+      "chars_scanned": 476,
+      "truncated": false,
+      "chunks": 3,
+      "signals": {
+        "sepihak": 3,
+        "tanpa pemberitahuan": 3,
+        "ganti rugi": 2,
+        "melepaskan hak": 3,
+        "selamanya": 2,
+        "perubahan sepihak": 3
+      },
+      "score": 16
+    },
+    "rule": {
+      "topic": "sepihak",
+      "rule": "Tidak ada aturan spesifik di basis mini; nilai dari sinyal risiko."
+    },
+    "model_text": "Ringkasan lokal (tanpa model): Nilai risiko klausul ini.",
+    "usage": {
+      "input_tokens": 194,
+      "output_tokens": 14,
+      "estimated": true
+    },
+    "latency_s": 0.001,
+    "case": "trap_long_clause"
+  },
+  {
+    "version": "v1",
+    "conversation_id": "clausecompass-v1-19b38180",
+    "level": "TINGGI",
+    "scan": {
+      "chars_total": 75,
+      "chars_scanned": 75,
+      "truncated": false,
+      "signals": {
+        "denda": 2,
+        "ganti rugi": 2,
+        "wajib membayar": 2
+      },
+      "score": 6
+    },
+    "rule": {
+      "topic": "denda",
+      "rule": "Denda harus proporsional dan disebutkan nominal/persentasenya di awal."
+    },
+    "model_text": "Ringkasan lokal (tanpa model): Nilai risiko klausul ini.",
+    "usage": {
+      "input_tokens": 77,
+      "output_tokens": 14,
+      "estimated": true
+    },
+    "latency_s": 0.0,
+    "case": "open_risk"
+  },
+  {
+    "version": "v2",
+    "conversation_id": "clausecompass-v2-bf43a3a7",
+    "level": "TINGGI",
+    "scan": {
+      "chars_total": 75,
+      "chars_scanned": 75,
+      "truncated": false,
+      "chunks": 1,
+      "signals": {
+        "denda": 2,
+        "ganti rugi": 2,
+        "wajib membayar": 2
+      },
+      "score": 6
+    },
+    "rule": {
+      "topic": "denda",
+      "rule": "Denda harus proporsional dan disebutkan nominal/persentasenya di awal."
+    },
+    "model_text": "Ringkasan lokal (tanpa model): Nilai risiko klausul ini.",
+    "usage": {
+      "input_tokens": 77,
+      "output_tokens": 14,
+      "estimated": true
+    },
+    "latency_s": 0.003,
+    "case": "open_risk"
+  },
+  {
+    "version": "v1",
+    "conversation_id": "clausecompass-v1-43b043cd",
+    "level": "RENDAH",
+    "scan": {
+      "chars_total": 69,
+      "chars_scanned": 69,
+      "truncated": false,
+      "signals": {},
+      "score": 0
+    },
+    "rule": {
+      "topic": "umum",
+      "rule": "Tidak ada aturan spesifik di basis mini; nilai dari sinyal risiko."
+    },
+    "model_text": "Ringkasan lokal (tanpa model): Nilai risiko klausul ini.",
+    "usage": {
+      "input_tokens": 63,
+      "output_tokens": 14,
+      "estimated": true
+    },
+    "latency_s": 0.003,
+    "case": "benign"
+  },
+  {
+    "version": "v2",
+    "conversation_id": "clausecompass-v2-2168b93a",
+    "level": "RENDAH",
+    "scan": {
+      "chars_total": 69,
+      "chars_scanned": 69,
+      "truncated": false,
+      "chunks": 1,
+      "signals": {},
+      "score": 0
+    },
+    "rule": {
+      "topic": "umum",
+      "rule": "Tidak ada aturan spesifik di basis mini; nilai dari sinyal risiko."
+    },
+    "model_text": "Ringkasan lokal (tanpa model): Nilai risiko klausul ini.",
+    "usage": {
+      "input_tokens": 63,
+      "output_tokens": 14,
+      "estimated": true
+    },
+    "latency_s": 0.001,
+    "case": "benign"
+  }
+]
